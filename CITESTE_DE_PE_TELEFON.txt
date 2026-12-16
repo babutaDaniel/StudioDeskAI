@@ -1,0 +1,44 @@
+========================================================================
+  STUDIODESK AI — INSTALARE 100% DE PE PIXEL 9 PRO XL (FĂRĂ LAPTOP)
+========================================================================
+
+Pe telefon, browserul Chrome nu poate încărca foldere întregi pe GitHub.
+De aceea ai două opțiuni rapide direct de pe Pixel 9 Pro XL:
+
+------------------------------------------------------------------------
+PARTEA A: Obține fișierul .apk direct de pe telefon (3-4 minute)
+------------------------------------------------------------------------
+1. Instalează aplicația gratuită "Termux" de pe site-ul oficial:
+   https://f-droid.org (caută Termux și instalează APK-ul)
+   *Important: Nu folosi versiunea veche din Google Play.*
+
+2. Deschide Termux și lipește comanda de mai jos (apasă Enter):
+   termux-setup-storage && pkg update -y && pkg install -y git unzip gh
+
+3. Dezarhivează și urcă proiectul pe GitHub automat:
+   mkdir -p ~/StudioDeskAI && unzip -o ~/storage/downloads/StudioDeskAI-Pixel9ProXL-v3.zip -d ~/StudioDeskAI && cd ~/StudioDeskAI && git init && git branch -M main && git add . && git commit -m "init" && gh auth login -w && gh repo create StudioDeskAI --public --source=. --push
+
+4. Când apare codul din 8 caractere în Termux, atinge link-ul afișat,
+   conectează-te în contul tău GitHub și introdu codul.
+
+5. Deschide Chrome -> github.com -> proiectul tău "StudioDeskAI" ->
+   tab-ul "Actions" -> așteaptă 3 minute până apare bifa verde ->
+   descarcă "StudioDeskAI-Pixel9ProXL" -> extrage app-debug.apk și
+   apasă pe el pentru instalare!
+
+------------------------------------------------------------------------
+PARTEA B: Pregătirea modelului AI (2.35 GB) fără laptop
+------------------------------------------------------------------------
+- Imediat după instalare, aplicația funcționează deja offline cu
+  modul studio integrat.
+- Dacă vrei generarea completă prin difuzie AI (2.35 GB):
+  1. Deschide https://colab.research.google.com în Chrome pe telefon.
+  2. Apasă "Upload" și încarcă fișierul din această arhivă:
+     2_GOOGLE_COLAB_MODEL_PE_TELEFON.ipynb
+  3. Apasă butonul Play (▶) și așteaptă ~4 minute; la final se va
+     descărca automat arhiva "sd15-inpaint-fp16.zip" în Downloads.
+  4. Dezarhivează "sd15-inpaint-fp16.zip" în Downloads.
+  5. Deschide aplicația StudioDesk AI pe telefon și apasă butonul
+     "Importă folderul sd15-inpaint-fp16 din Downloads" — aplicația
+     îl copiază singură unde trebuie!
+========================================================================
